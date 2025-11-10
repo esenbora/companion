@@ -1,0 +1,15 @@
+name = "shipahead-template"
+main = "./.output/server/index.mjs"
+compatibility_date = "2025-09-03"
+compatibility_flags = [ "nodejs_compat", "nodejs_compat_populate_process_env" ]
+
+[assets]
+directory = "./.output/public"
+binding = "ASSETS"
+
+[observability.logs]
+enabled = true
+
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "your-hyperdrive-id"

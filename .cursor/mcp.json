@@ -1,0 +1,79 @@
+{
+    "name": "nuxt4-boilerplate",
+    "description": "Nuxt 4 + Tailwind v4 + DaisyUI v5 + Drizzle ORM + BetterAuth + Stripe + Resend + Vue Email + AWS S3 + PWA + Upstash Redis RateLimit",
+    "languages": ["javascript", "vue", "sql", "html", "css", "json", "md"],
+    "frameworks": ["nuxt", "vue", "tailwindcss", "daisyui", "drizzle-orm", "better-auth"],
+    "tools": [
+        "@aws-sdk/client-s3",
+        "stripe",
+        "resend",
+        "@upstash/redis",
+        "@upstash/ratelimit",
+        "@vite-pwa/nuxt",
+        "@vue-email/components",
+        "@vue-email/render",
+        "postgres",
+        "marked",
+        "front-matter"
+    ],
+    "style": {
+        "useScriptSetup": true,
+        "useCompositionApi": true,
+        "usePascalCaseComponents": true,
+        "useCamelCaseModules": true,
+        "preferTailwindUtilities": true,
+        "noInlineCssInUi": true,
+        "i18nAllStringsVia$t": true
+    },
+    "frontendConventions": {
+        "useSharedComponents": true,
+        "components": {
+            "image": "components/Image.vue",
+            "buttonWithLoading": "components/Button/WithProcess.vue",
+            "buttonCheckout": "components/Button/Checkout.vue",
+            "noData": "components/NoData.vue",
+            "skeleton": "components/Skeleton.vue",
+            "modal": "components/Modal.vue",
+            "icon": "components/IconDisplay.vue"
+        }
+    },
+    "emailConventions": {
+        "library": "@vue-email/components + @vue-email/render",
+        "layout": "server/services/email/components/BaseEmailLayout.vue",
+        "render": "Always render HTML + plain text (e.g. html-to-text)",
+        "links": "Absolute URLs only",
+        "styling": "Class-only via theme object (no CSS variables)"
+    },
+    "blog": {
+        "structure": "public/blog/<slug>/index.<locale>.md & public/blog/list.<locale>.json",
+        "listFetch": "SSR useFetch('/blog/list.<locale>.json') with default: []",
+        "slugFetch": "SSR fetch '/blog/<slug>/index.<locale>.md' as text; parse with front-matter and render with marked",
+        "runtimeDependencies": ["marked", "front-matter"]
+    },
+    "serverConventions": {
+        "apiDir": "server/api",
+        "dbDir": "server/database",
+        "servicesDir": "server/services",
+        "aiDir": "server/ai",
+        "storageDir": "server/storage",
+        "middlewareDir": "server/middleware",
+        "rateLimitMiddleware": "server/middleware/rateLimit.js"
+    },
+    "commands": {
+        "dev": "npm run dev",
+        "build": "npm run build",
+        "lint": "npm run lint",
+        "generate": "npm run generate"
+    },
+    "environments": {
+        "node": ">=22.0",
+        "npm": ">=10.0.0"
+    },
+    "notes": [
+        "public/ is served statically; blog JSON/MD are loaded via SSR useFetch.",
+        "Keep front-matter in dependencies (runtime).",
+        "Resend dev: unverified domains can only send to your own address.",
+        "Use Nuxt Image (or Image wrapper) for externals where possible."
+    ],
+    "version": "1.0.0"
+}

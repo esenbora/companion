@@ -1,0 +1,483 @@
+{
+    "components": {
+        "buttonCheckout": {
+            "getStarted": "Get {appName}"
+        },
+        "creatorIntro": {
+            "headline": "Hey yo! It's {name}",
+            "contentHtml": "<p>I'm {name}, the creator of {appName}. I've also built <a href=\"{bioLink}\" class=\"link link-primary font-semibold underline\">{totalBuilt} startups</a>.</p><p>I learned that it's just a waste of time to <b>keep building the same things from scratch</b> over and over.</p><p>So I built {appName} for 3 reasons:</p><ol class=\"list-decimal ml-6 space-y-1\"><li><b>Save time</b> and focus on more</li><li><b>Avoid headaches</b> like emails ending in spam or doing the same thing</li><li><b>Get profitable fast</b>: ship more, learn more, earn more.</li></ol><p>Now I save multiple hours every time I build and so do thousands of others using {appName}.</p>"
+        },
+        "featuresGrid": {
+            "title": "What You'll Get With Our SaaS",
+            "description": "Everything you need to launch, scale, and manage your SaaS product with ease.",
+            "features": [
+                {
+                    "title": "User Feedback & Insights",
+                    "description": "Collect, manage, and analyze user feedback to improve your product.",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "title": "Custom Branding",
+                    "description": "Personalize your platform with your own logo, colors, and branding.",
+                    "image": "https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "title": "Team Collaboration",
+                    "description": "Invite your team, assign roles, and manage projects together seamlessly.",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "title": "Feature Prioritization",
+                    "description": "Let users upvote features and decide what to build next.",
+                    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=80"
+                }
+            ]
+        },
+        "featuresPlatforms": {
+            "title": "Featured on leading startup platforms",
+            "description": "Proudly featured across startup platforms where founders and makers launch their ideas."
+        },
+        "featuresPreview": {
+            "title": "Everything You Need To Launch Your SaaS",
+            "description": "All-in-one platform to launch, scale, and manage your SaaS business.",
+            "features": [
+                {
+                    "key": "feedback",
+                    "label": "User Feedback",
+                    "description": "Collect, manage, and analyze feedback to improve your product.",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "key": "branding",
+                    "label": "Custom Branding",
+                    "description": "Personalize your platform with your own logo, colors, and styles.",
+                    "image": "https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "key": "collaboration",
+                    "label": "Team Collaboration",
+                    "description": "Invite teammates, assign roles, and manage projects together.",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "key": "prioritization",
+                    "label": "Feature Prioritization",
+                    "description": "Let users upvote features so you know what to build next.",
+                    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=80"
+                }
+            ]
+        },
+        "featureTabs": {
+            "title": "Explore Features Instantly",
+            "description": "Switch between features to see what our platform offers.",
+            "tabs": [
+                {
+                    "key": "tabA",
+                    "label": "Tab A",
+                    "content": [
+                        "First awesome thing about Tab A.",
+                        "Another Tab A advantage.",
+                        "<span class='text-success font-bold'>Special for Tab A!</span>"
+                    ]
+                },
+                {
+                    "key": "tabB",
+                    "label": "Tab B",
+                    "content": ["Tab B does this very well.", "Benefit number two of Tab B."]
+                },
+                {
+                    "key": "tabC",
+                    "label": "Tab C",
+                    "content": ["Tab C is super fast.", "Tab C works everywhere."]
+                }
+            ]
+        },
+        "testimonialAvatars": {
+            "usedOurService": "Over {people} people have used our service"
+        },
+        "testimonialGrid": {
+            "title": "What Our Users Say",
+            "description": "Early users have discovered to speed their developments"
+        },
+        "badge": {
+            "builtWith": "Built with"
+        },
+        "cta": {
+            "title": "Build Faster With Less Effort",
+            "description": "Don’t waste another day building from scratch. Get our boilerplate and start saving time today!"
+        },
+        "faq": {
+            "title": "FAQ",
+            "questions": [
+                {
+                    "question": "What do I get exactly?",
+                    "answer": "To get the things user wants"
+                },
+                {
+                    "question": "Can I get a refund?",
+                    "answer": "No, we do not offer refunds."
+                },
+                {
+                    "question": "I have another question",
+                    "answer": "Contact us by email"
+                }
+            ]
+        },
+        "footer": {
+            "sectionTitle": "Footer",
+            "copyright": "© {year} - All rights reserved",
+            "links": "Links",
+            "home": "Home",
+            "legal": "Legal",
+            "more": "More",
+            "affiliates": "Affiliates"
+        },
+        "howItWorks": {
+            "title": "How It Works",
+            "description": "Kickstart your SaaS journey in three easy steps — get your project running in minutes and focus on building, not boilerplate.",
+            "steps": {
+                "1": {
+                    "title": "Clone & Install",
+                    "description": "Clone the boilerplate repository and install dependencies with a single command."
+                },
+                "2": {
+                    "title": "Customize Features",
+                    "description": "Easily configure authentication, payments, and etc to match your brand and business needs."
+                },
+                "3": {
+                    "title": "Deploy & Grow",
+                    "description": "Launch your SaaS product to production quickly and scale with built-in best practices."
+                }
+            }
+        },
+        "leadCapture": {
+            "button": "Join Waitlist",
+            "success": "You've been added to the waitlist!",
+            "alreadyJoined": "You're already on the waitlist. Thanks!"
+        },
+        "modal": {
+            "title": "Are You Sure?",
+            "description": "Please confirm your action. You can cancel if you are not sure.",
+            "confirmText": "Confirm",
+            "closeText": "Close"
+        },
+        "navbar": {
+            "reviews": "Reviews"
+        },
+        "noData": {
+            "message": "No Data Found!"
+        },
+        "pricing": {
+            "title": "Pricing",
+            "description": "Choose the plan that works best for you.",
+            "popular": "Popular",
+            "bundle": "Bundle",
+            "starter": "Starter",
+            "pro": "Pro",
+            "tierDescription": {
+                "starter": "Best for beginner",
+                "pro": "Best for pro"
+            },
+            "features": {
+                "nuxtjs": "NuxtJS boilerplate",
+                "oauth": "User oauth",
+                "database": "Database",
+                "emails": "Emails",
+                "latestUpdates": "Latest updates",
+                "support247": "24/7 support"
+            },
+            "oneTimePayment": "Pay Once • Access Forever",
+            "subscriptionPayment": "$0.00 due today. No credit card required.",
+            "perMonth": "/ month",
+            "monthly": "Monthly",
+            "yearly": "Yearly",
+            "billedAs": "Billed as {yearlyTotalPrice}/year",
+            "saved": "Save {totalSaved}"
+        },
+        "problem": [
+            "Spending too much time on <span class='text-primary font-bold'>authentication</span>",
+            "<span class='text-primary font-bold'>Emails</span> landing in <span class='text-primary font-bold'>spam</span> or not delivered",
+            "<span class='text-primary font-bold'>Starting from scratch</span> on every new project"
+        ]
+    },
+    "common": {
+        "siteTagline": "Stop wasting months, ship your SaaS in days",
+        "siteDescription": "Save hours of development and skip the boring setup with a Nuxt boilerplate that helps you focus on what matters most, launch faster and stay ahead",
+        "learnMore": "Learn More",
+        "back": "Back",
+        "save": "Save",
+        "saved": "Saved",
+        "cancel": "Cancel",
+        "home": "Home"
+    },
+    "auth": {
+        "signIn": "Sign In",
+        "adminSignIn": "Admin Sign In",
+        "signInOauth": "Sign In with {provider}",
+        "signOut": "Sign Out",
+        "signUp": "Sign Up",
+        "signUpOauth": "Sign up with {provider}",
+        "email": "Email",
+        "password": "Password",
+        "signInSuccess": "Sign In successful!",
+        "invalid": "Invalid email or password.",
+        "or": "or",
+        "magicEmail": "Email for Magic Link",
+        "magicSignIn": "Send Magic Link",
+        "magicLinkSent": "Magic link sent! Please check your email.",
+        "magicLinkFail": "Failed to send magic link. Try again.",
+        "forgotPassword": "Forgot password?",
+        "noAccount": "No account? Sign Up",
+        "name": "Name",
+        "haveAccount": "Already have an account? Sign In",
+        "signUpSuccess": "Registration successful!",
+        "signUpSuccessEmailVerify": "Registration successful! Please check your email to verify.",
+        "signUpFail": "Registration failed. Please try again.",
+        "sendResetLink": "Send Reset Link",
+        "forgotSent": "Password reset link sent! Please check your email.",
+        "forgotFail": "Failed to send reset link. Please try again.",
+        "backToSignIn": "Back to Sign In",
+        "resetPassword": "Reset Password",
+        "newPassword": "New Password",
+        "confirmPassword": "Confirm New Password",
+        "resetSuccess": "Your password has been reset. You may now sign in.",
+        "resetFail": "Failed to reset password. Please try again.",
+        "passwordHint": "Must be more than 8 characters, including At least one number, At least one lowercase letter, At least one uppercase letter",
+        "passwordsNoMatch": "Passwords do not match.",
+        "verifyEmail": "Verify Email",
+        "verifying": "Verifying your email...",
+        "userNotFound": "User not found",
+        "emailNotVerified": "Verify your email",
+        "emailNotVerifiedDesc": "Please verify your email to continue.",
+        "sendEmail": "Resend email",
+        "sendEmailSuccess": "Verification email sent.",
+        "sendEmailError": "Couldn't send email. Try again."
+    },
+    "userStatus": {
+        "active": "Active",
+        "banned": "Banned"
+    },
+    "userRole": {
+        "user": "User",
+        "admin": "Admin"
+    },
+    "subscriptionStatus": {
+        "active": "Active",
+        "pastDue": "Past Due",
+        "canceled": "Canceled",
+        "trialing": "Trialing",
+        "unpaid": "Unpaid",
+        "incomplete": "Incomplete"
+    },
+    "error": {
+        "oops": "{statusCode} - Oops!",
+        "bumpInRoad": "Looks like you’ve hit a bump in the road.",
+        "notYourFault": "Don't worry, it's not your fault. Let's get you back on track.",
+        "backToHome": "Back to Home",
+        "somethingWrong": "Something Went Wrong, Please Try Again!"
+    },
+    "emailTemplate": {
+        "forgotPassword": {
+            "subject": "Reset Your Password",
+            "greeting": "Hi {name},",
+            "instructions": "We received a request to reset your password. Click the button below to proceed:",
+            "button": "Reset Password",
+            "disclaimer": "If you didn’t request a password reset, you can safely ignore this email."
+        },
+        "magicLink": {
+            "subject": "Your Secure Sign In Link",
+            "instructions": "Click the button sign in. This link will expire in 30 minutes and can only be used once.",
+            "button": "Sign In to Your Account",
+            "footer": "If you didn’t request this sign in link, you can safely ignore this email."
+        },
+        "verifyEmail": {
+            "subject": "Verify Your Email Address",
+            "greeting": "Hello {name},",
+            "instructions": "Please click the button below to verify your email address.",
+            "button": "Verify Email",
+            "disclaimer": "If you didn’t sign up for an account, you can safely ignore this email."
+        },
+        "waitlistConfirmation": {
+            "subject": "You're In!",
+            "greeting": "Hello!",
+            "body1": "Thanks for Joining the Waitlist!",
+            "body2": "You're officially on the list for {appName} — we can't wait to share it with you soon.",
+            "instructions": "Hang tight—launch is coming soon. We'll notify you the moment it's live!",
+            "footer": "Thanks for being part of our journey. We couldn't have done it without you!",
+            "closing": "Questions? Reply {email} anytime. We'll keep you posted — no spam, promise."
+        },
+        "waitlistNotification": {
+            "subject": "{appName} is Live! 🎉",
+            "greeting": "Hello!",
+            "body1": "We're thrilled to announce that {appName} is officially ready!",
+            "body2": "As one of our earliest supporters on the waitlist, you get priority access and a special 20% off your first year.",
+            "instructions": "Head over to the link below to create your account and dive in. Your spot is reserved!",
+            "button": "Get Early Access Now",
+            "footer": "Thanks for being part of our journey. We couldn't have done it without you!",
+            "closing": "Questions? Reply {email} anytime."
+        }
+    },
+    "pages": {
+        "admin": {
+            "title": "Dashboard",
+            "description": "Overview of user statistics and billing for your SaaS application.",
+            "dashboardItems": {
+                "totalUsers": {
+                    "label": "Total Users",
+                    "desc": "All registered users in the system."
+                },
+                "admins": {
+                    "label": "Admins",
+                    "desc": "Users with administrative access."
+                },
+                "members": {
+                    "label": "Members",
+                    "desc": "Regular users without admin access."
+                },
+                "signUps7d": {
+                    "label": "New signups (7d)",
+                    "desc": "Number of users who signed up in the last 7 days."
+                },
+                "billing": {
+                    "label": "Billing & subscriptions",
+                    "desc": "Manage revenue and subscriptions in Stripe.",
+                    "btn": "Open Stripe"
+                }
+            },
+            "signIn": {
+                "title": "Admin Sign In",
+                "description": "Access the admin panel to manage users, view statistics, and configure settings."
+            },
+            "users": {
+                "title": "User Management",
+                "description": "Administer all users in your workspace. View, search, and manage user roles, status, and subscriptions from a single dashboard.",
+                "searchPlaceholder": "Search users...",
+                "searchButton": "Search",
+                "table": {
+                    "name": "Name",
+                    "email": "Email",
+                    "role": "Role",
+                    "status": "Status",
+                    "plan": "Plan",
+                    "subscription": "Subscription",
+                    "created": "Created",
+                    "updated": "Updated",
+                    "action": "Action",
+                    "edit": "Edit"
+                },
+                "pagination": "Page {page} of {totalPages}",
+
+                "create": {
+                    "title": "Create Admin",
+                    "description": "Create a new admin user who can access the admin panel.",
+                    "breadcrumb": "Create Admin",
+                    "name": "Name",
+                    "email": "Email",
+                    "password": "Password",
+                    "submit": "Create Admin"
+                },
+                "edit": {
+                    "title": "Edit User",
+                    "description": "Modify user account details, including role and status, from the admin control panel. Keep your platform’s user base up to date.",
+                    "name": "Name",
+                    "email": "Email",
+                    "role": "Role",
+                    "status": "Status",
+                    "created": "Created",
+                    "updated": "Updated",
+                    "setAdminPassword": "Set Admin Password",
+                    "setAdminPasswordDescription": "Only for admin accounts. Overrides the current password.",
+                    "newPassword": "New Password",
+                    "setPassword": "Set Password",
+                    "setPasswordSuccess": "Set Password Successfully!"
+                }
+            }
+        },
+        "blog": {
+            "title": "Blog",
+            "description": "Read the latest blogs and updates of {appName}"
+        },
+        "profile": {
+            "title": "Profile",
+            "description": "View and update your personal profile information, including your name and email address.",
+            "required": "This field is required.",
+            "success": "Profile updated successfully!",
+            "name": "Name",
+            "email": "Email",
+            "update": "Update",
+
+            "billing": {
+                "title": "Billing",
+                "description": "Manage your subscription, view your current plan, and update your billing information.",
+                "status": "Status",
+                "plan": "Plan",
+                "endsAt": "Ends At",
+                "pastDueDescription": "Payment failed. Please update your payment method.",
+                "canceledDescription": "Your subscription is canceled.",
+                "update": "Update Subscription",
+                "cancel": "Cancel Subscription",
+                "subscribe": "Subscribe Now",
+                "cancelSubscriptionModal": {
+                    "title": "Are you sure?",
+                    "description": "This action cannot be undone. Do you really want to cancel your subscription?",
+                    "confirmText": "Yes, Cancel",
+                    "cancelText": "No, Keep Subscription"
+                }
+            },
+            "password": {
+                "title": "Password Settings",
+                "description": "Update your account password securely. For best security, choose a strong password that you have not used elsewhere.",
+                "current": "Current Password",
+                "new": "New Password",
+                "confirm": "Confirm New Password",
+                "update": "Update Password",
+                "success": "Password updated successfully!",
+                "fail": "Failed to update password. Please check your current password and try again.",
+                "mismatch": "New password and confirm password do not match.",
+                "required": "This field is required.",
+                "passwordHint": "Must be more than 8 characters, including At least one number, At least one lowercase letter, At least one uppercase letter"
+            }
+        },
+        "sign-in": {
+            "title": "Sign In",
+            "description": "Sign in to access your account and start building your project faster."
+        },
+        "forgot-password": {
+            "title": "Forgot Password",
+            "description": "Enter your email address and we'll send you instructions to reset your password."
+        },
+        "sign-up": {
+            "title": "Create Account",
+            "description": "Sign up for a free account and get instant access to all features."
+        },
+        "reset-password": {
+            "title": "Reset Password",
+            "description": "Create a new password to secure your account."
+        },
+        "payment-failed": {
+            "title": "Payment Cancelled",
+            "message": "Your payment was not completed.",
+            "reassurance": "Don't worry, you have not been charged. You can try again or return to the home page.",
+            "tryAgain": "Try Again",
+            "backToHome": "Back to Home"
+        },
+        "payment-success": {
+            "title": "Payment Successful",
+            "message": "Your payment was completed successfully.",
+            "reassurance": "You're all set.",
+            "backToHome": "Back to Home"
+        },
+        "tos": {
+            "title": "Terms of Services",
+            "lastUpdated": "Last updated: {date}",
+            "description": "Read the full terms and conditions for {appName}. This page outlines the rules, obligations, and usage guidelines for all users of {appName}.",
+            "sections": []
+        },
+        "privacy-policy": {
+            "title": "Privacy Policy",
+            "lastUpdated": "Last updated: {date}",
+            "description": "Learn how {appName} collects, uses, and protects your data. Read our privacy policy to understand your rights and our data handling practices.",
+            "sections": []
+        }
+    }
+}

@@ -1,0 +1,12 @@
+[
+    {
+        "slug": "sample-slug",
+        "title": "Hello World: My First Nuxt Blog Post",
+        "description": "A comprehensive guide to getting started with your Nuxt blog, covering essential features and styling tips.",
+        "date": "2025-07-16T00:00:00.000Z",
+        "category": "Web Development",
+        "thumbnail": "/images/open-graph.png",
+        "author": "John",
+        "path": "/blog/sample-slug/index.en.md"
+    }
+]

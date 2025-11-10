@@ -1,0 +1,36 @@
+# Build outputs
+dist/
+.output/
+.nuxt/
+.nitro/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment files
+.env
+.env.*
+!.env.example  # keep an example env template
+
+# Temporary files
+*.tmp
+*.temp

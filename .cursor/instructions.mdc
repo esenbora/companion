@@ -1,0 +1,126 @@
+# Project Purpose
+Nuxt 4 app with Tailwind v4 + [DaisyUI v5](https://daisyui.com/llms.txt), [Drizzle ORM](https://orm.drizzle.team/llms-full.txt) (Postgres), [BetterAuth](https://www.better-auth.com/llms.txt), [Stripe](https://docs.stripe.com/llms.txt), [Resend](https://resend.com/docs/llms-full.txt), Vue Email, AWS S3, PWA, and [Upstash Redis](https://upstash.com/docs/llms-full.txt) + RateLimit.
+
+---
+
+## Tech Stack Guardrails
+- **Framework:** [Nuxt 4](https://nuxt.com/llms-full.txt), Vue 3, `<script setup>`, Composition API only.
+- **Styling:** Tailwind v4 utilities + [DaisyUI v5](https://daisyui.com/llms.txt). Avoid inline styles in app UI (emails are the exception).
+- **Database:** [Drizzle ORM](https://orm.drizzle.team/llms-full.txt) (`drizzle-orm`, `postgres`). DB code in server/database. Business logic in server/services. Generic helpers in server/utils. No raw SQL in components.
+- **Auth:** [BetterAuth](https://www.better-auth.com/llms.txt). Secrets/config via `.env` / runtimeConfig.
+- **Email:** `@vue-email/components` + `@vue-email/render`. Use `BaseEmailLayout` with theme object + computed CSS (no CSS vars). Render **HTML + plain text**.
+- **Storage:** AWS S3 via `@aws-sdk/client-s3`.
+- **Rate limiting:** `@upstash/ratelimit` + `@upstash/redis` for sensitive endpoints (optional dynamic import).
+- **i18n:** `vue-i18n` for all user-facing strings.
+- **Payments:** [Stripe](https://docs.stripe.com/llms.txt) SDK + webhooks.
+- **PWA:** `@vite-pwa/nuxt`.
+- **Runtime:** Node >= 22 (22 LTS recommended), npm >= 10.
+
+---
+
+## Folder Layout
+- `app/` → application UI  
+  - `components/` → reusable Vue components  
+  - `pages/` → route pages  
+  - `layouts/` → page layouts  
+  - `composables/` → reusable composables  
+  - `assets/` → global styles, images  
+
+- server/
+  - ai/ → LLM client (index.js – OpenRouter wrapper)
+  - api/ → API routes (admin/, auth/, cron/, storage/, stripe/)
+  - auth/  ← BetterAuth config (index.js, session.js)
+  - database/ → DB config & schema (drizzle.config.js, schema.js, init.js)
+  - jobs/ → scheduled jobs (sendReminderEmails.js)
+    - cron-runner.js
+  - middleware/ → rateLimit.js, robotHeader.js, verifyCaptcha.js
+  - services/ → business logic (domain services)
+    - email/ → Vue Email components/, templates/, send.js
+    - admin/
+    - billing/
+      - stripeUsers.js
+  - storage/ → S3 client (index.js)
+  - utils/ → apiResponse.js, locale.js, session.js
+
+---
+
+## Frontend UI Rules
+- **Images** → `components/Image.vue`
+- **Buttons (with loading)** → `components/Button/WithProcess.vue`
+- **Checkout buttons** → `components/Button/Checkout.vue`
+- **Empty state** → `components/NoData.vue`
+- **Skeletons** → `components/Skeleton.vue`
+- **Confirmation modal** → `components/Modal.vue`
+- **Icons** → `components/IconDisplay.vue` (`name` prop)
+
+> Do **not** reimplement these in pages—reuse components above.
+
+---
+
+## Coding Conventions
+- PascalCase for `.vue` components; camelCase for JS.
+- `<script setup>` everywhere; keep components small.
+- All user-facing strings must use `t('...')`.
+- Reusable UI in `app/components`, not `app/pages`.
+- Extract constants; avoid magic strings.
+- Keep UI and business logic separate (use composables + `server/services`).
+
+---
+
+## Styling Rules
+- Tailwind v4 + [DaisyUI v5](https://daisyui.com/llms.txt); mobile-first.
+- Spacing rhythm: 4/8px steps.
+- **Emails:** class-only styling via `BaseEmailLayout` (theme + computed CSS). **No CSS variables** in emails.
+
+---
+
+## Accessibility
+- Buttons for actions, anchors for navigation.
+- Accessible names/labels on all interactive elements.
+- Associate labels with controls; add `aria-*` only when needed.
+
+---
+
+## Performance
+- Use Nuxt Image (or `Image` wrapper) for externals where possible.
+- Lazy-load heavy components/libs.
+- Add rate limiting to sensitive endpoints; consider caching/route rules.
+
+---
+
+## Email Specifics
+- Use `BaseEmailLayout.vue` + Vue Email components (`Text`, `Button`, `Container`, etc.).
+- Render **HTML + plaintext** (e.g., `html-to-text`).
+- Links must be **absolute URLs**.
+- Outlook-safe CTAs: prefer `<Button>` from Vue Email.
+- **Resend dev rules:** unverified domains can only send to your own email. Verify domain to send broadly. Use `from: "App <onboarding@resend.dev>"` or your verified domain in prod.
+
+---
+
+## Blog Content (Public Files)
+- Structure: `public/blog/<slug>/index.<locale>.md`, `public/blog/list.<locale>.json`
+- List page: SSR `useFetch('/blog/list.<locale>.json')` with `default: []`
+- Slug page: SSR fetch MD as **text**; parse with `front-matter` → render via `marked`
+- Only call `d()` when date is valid; set SEO once meta is ready
+
+---
+
+## Storage (S3)
+- Auth required; keys under `users/{userId}/...`
+- Upload: validate size + MIME; key = `users/{userId}/{ts}-{uuid}{ext}`
+- GET: stream via S3; set `Content-Type`, `ETag`, `Last-Modified`, `Content-Disposition: attachment`
+- DELETE: idempotent; success even if missing
+
+---
+
+## PR Checklist
+- Folder structure & naming respected?
+- UI used the mandated components (**Image / ButtonWithProcess / ButtonCheckout / NoData / Skeleton / Modal / IconDisplay**) where applicable?
+- Blog lists/slug use SSR useFetch (no flicker); front-matter in dependencies.
+- Storage endpoints: auth + user prefix; upload validation; GET streams; DELETE idempotent.
+- Rate-limit applied to sensitive routes.
+- Stripe webhooks: signature verified; idempotency handled; user updates conditional.
+- Emails use Vue Email BaseEmailLayout and include plaintext version.
+- All user-facing strings via t('...').
+- Tailwind/DaisyUI classes responsive & consistent.
+- No secrets committed.

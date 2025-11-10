@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@plugin "@tailwindcss/typography";
+@plugin "daisyui" {
+    /*
+        👇 Pick a DaisyUI theme for the whole site (see all options: https://daisyui.com/docs/themes/)
+        It’s recommended to enable only one theme for best performance.
+        Example: themes: light --default;
+        You can enable multiple themes for theme switching:
+        themes: light --default, dark, cupcake;
+    */
+    themes: all;
+}
+
+@layer base {
+    html {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+        scroll-behavior: smooth;
+    }
+}
